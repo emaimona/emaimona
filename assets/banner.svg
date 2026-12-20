@@ -1,0 +1,85 @@
+<svg width="1600" height="400" viewBox="0 0 1600 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Emanuel Nzinga Maimona — Software Engineer and Technology Entrepreneur. Learn to build. Lead to solve.">
+  <title>Emanuel Nzinga Maimona — Software Engineer &amp; Technology Entrepreneur</title>
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1628" />
+      <stop offset="55%" stop-color="#101f35" />
+      <stop offset="100%" stop-color="#0b1628" />
+    </linearGradient>
+    <radialGradient id="glow" cx="12%" cy="45%" r="55%">
+      <stop offset="0%" stop-color="#c5a572" stop-opacity="0.10" />
+      <stop offset="100%" stop-color="#c5a572" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+
+  <rect width="1600" height="400" fill="url(#bg)" />
+  <rect width="1600" height="400" fill="url(#glow)" />
+
+  <!-- Editorial rule lines -->
+  <line x1="90" y1="54" x2="1510" y2="54" stroke="#c5a572" stroke-width="1" opacity="0.35" />
+  <line x1="90" y1="346" x2="1510" y2="346" stroke="#c5a572" stroke-width="1" opacity="0.35" />
+
+  <!-- Distributed-systems network motif, background right -->
+  <g stroke="#c5a572" stroke-width="1" fill="none" opacity="0.16">
+    <line x1="962.9" y1="43.7" x2="1055.4" y2="126.3" />
+    <line x1="962.9" y1="43.7" x2="965.3" y2="188.7" />
+    <line x1="1128.5" y1="54.9" x2="1055.4" y2="126.3" />
+    <line x1="1128.5" y1="54.9" x2="1193.2" y2="133.7" />
+    <line x1="1397.2" y1="36.8" x2="1540.2" y2="36.7" />
+    <line x1="1397.2" y1="36.8" x2="1341.0" y2="130.5" />
+    <line x1="1397.2" y1="36.8" x2="1457.6" y2="137.8" />
+    <line x1="1540.2" y1="36.7" x2="1457.6" y2="137.8" />
+    <line x1="1055.4" y1="126.3" x2="965.3" y2="188.7" />
+    <line x1="1193.2" y1="133.7" x2="1271.1" y2="206.4" />
+    <line x1="1341.0" y1="130.5" x2="1271.1" y2="206.4" />
+    <line x1="1341.0" y1="130.5" x2="1417.0" y2="196.6" />
+    <line x1="1457.6" y1="137.8" x2="1417.0" y2="196.6" />
+    <line x1="1457.6" y1="137.8" x2="1551.9" y2="203.3" />
+    <line x1="965.3" y1="188.7" x2="975.1" y2="346.4" />
+    <line x1="1271.1" y1="206.4" x2="1197.4" y2="262.3" />
+    <line x1="1271.1" y1="206.4" x2="1322.4" y2="263.2" />
+    <line x1="1417.0" y1="196.6" x2="1455.6" y2="268.8" />
+    <line x1="1551.9" y1="203.3" x2="1455.6" y2="268.8" />
+    <line x1="1551.9" y1="203.3" x2="1535.7" y2="363.7" />
+    <line x1="1197.4" y1="262.3" x2="1111.6" y2="362.2" />
+    <line x1="1197.4" y1="262.3" x2="1263.9" y2="340.8" />
+    <line x1="1322.4" y1="263.2" x2="1263.9" y2="340.8" />
+    <line x1="1455.6" y1="268.8" x2="1535.7" y2="363.7" />
+    <line x1="975.1" y1="346.4" x2="1111.6" y2="362.2" />
+  </g>
+  <g fill="#c5a572" opacity="0.4">
+    <circle cx="962.9" cy="43.7" r="3.4" />
+    <circle cx="1128.5" cy="54.9" r="2.6" />
+    <circle cx="1397.2" cy="36.8" r="2.6" />
+    <circle cx="1540.2" cy="36.7" r="3.4" />
+    <circle cx="1055.4" cy="126.3" r="2.6" />
+    <circle cx="1193.2" cy="133.7" r="2.6" />
+    <circle cx="1341.0" cy="130.5" r="3.4" />
+    <circle cx="1457.6" cy="137.8" r="2.6" />
+    <circle cx="965.3" cy="188.7" r="2.6" />
+    <circle cx="1271.1" cy="206.4" r="3.4" />
+    <circle cx="1417.0" cy="196.6" r="2.6" />
+    <circle cx="1551.9" cy="203.3" r="2.6" />
+    <circle cx="1197.4" cy="262.3" r="3.4" />
+    <circle cx="1322.4" cy="263.2" r="2.6" />
+    <circle cx="1455.6" cy="268.8" r="2.6" />
+    <circle cx="975.1" cy="346.4" r="3.4" />
+    <circle cx="1111.6" cy="362.2" r="2.6" />
+    <circle cx="1263.9" cy="340.8" r="2.6" />
+    <circle cx="1535.7" cy="363.7" r="3.4" />
+  </g>
+
+  <!-- EM monogram, faithful to emanuelmaimona.vercel.app brand mark -->
+  <g transform="translate(100,158) scale(3)" fill="none" stroke-linejoin="miter">
+    <path d="M17 8H6V32H17M6 20H15M21 32V8L27 20L34 8V32" stroke="#f8f7f4" stroke-width="3.5" />
+    <path d="M21 36H34" stroke="#c5a572" stroke-width="2.2" />
+  </g>
+
+  <!-- Divider -->
+  <line x1="256" y1="140" x2="256" y2="268" stroke="#c5a572" stroke-width="1" opacity="0.4" />
+
+  <!-- Name, role, motto -->
+  <text x="296" y="196" font-family="Georgia, 'Times New Roman', serif" font-size="56" fill="#f8f7f4" letter-spacing="1.5">EMANUEL NZINGA MAIMONA</text>
+  <text x="297" y="236" font-family="Helvetica Neue, Arial, sans-serif" font-size="23" fill="#c5a572" letter-spacing="1.5">SOFTWARE ENGINEER &amp; TECHNOLOGY ENTREPRENEUR</text>
+  <text x="297" y="274" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="20" fill="#b8c4d4">Learn to build. Lead to solve.</text>
+</svg>

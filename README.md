@@ -1,30 +1,46 @@
-![Master](https://emaimona.github.io/assets/img/cover.jpg)
-<h1 align="center">Hi 👋, I'm Emanuel Nzinga Maimona</h1>
-<h3 align="center">I am a passionate Software Engineer, who loves to combine the useful with the pleasant, that is, creativity and critical thinking with technical and programming skills to make history by not just pointing but fixing problems.</h3>
-
-<img align="right" id="1" alt="Me" widht="350" height="350"  src="https://emaimona.github.io/assets/img/f6_circ-2.png">
-
-
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=emaimona&label=Profile%20views&color=0e75b6&style=flat" alt="emaimona" /> </p>
-
-- 🔭 I’m currently working on [My Developer portfolio](https://emaimona.github.io)
-
-- 🌱 I’m currently learning **Docker**
-
-- 👨‍💻 All of my projects are available at [https://emaimona.github.io](https://emaimona.github.io)
-
-- 📫 How to reach me **emanuelmaimona@gmail.com**
-
-- 📄 Know about my experiences [https://emaimona.github.io/resume.pdf](https://emaimona.github.io/resume.pdf)
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/emanuel-nzinga-maimona" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="emanuel-nzinga-maimona" height="30" width="40" /></a>
-<a href="https://www.hackerrank.com/emanuelmaimona" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg" alt="emanuelmaimona" height="30" width="40" /></a>
-<a href="https://auth.geeksforgeeks.org/user/emanuelmaimona" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/geeks-for-geeks.svg" alt="emanuelmaimona" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/emanuelmaimona" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="j" height="30" width="40" /></a>
+<p align="center">
+  <img src="assets/banner.svg" alt="Emanuel Nzinga Maimona — Software Engineer and Technology Entrepreneur. Learn to build. Lead to solve." width="100%" />
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://www.gnu.org/software/bash/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/gnu_bash/gnu_bash-icon.svg" alt="bash" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://circleci.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/circleci/circleci-icon.svg" alt="circleci" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cs/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://golang.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/go/go-original.svg" alt="go" width="40" height="40"/> </a> <a href="https://heroku.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/heroku/heroku-icon.svg" alt="heroku" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.jenkins.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="jenkins" width="40" height="40"/> </a> <a href="https://jestjs.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/jestjsio/jestjsio-icon.svg" alt="jest" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.nginx.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nginx/nginx-original.svg" alt="nginx" width="40" height="40"/> </a> <a href="https://www.oracle.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" alt="oracle" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://www.rabbitmq.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/rabbitmq/rabbitmq-icon.svg" alt="rabbitMQ" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://spring.io/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/springio/springio-icon.svg" alt="spring" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> </p>
+<img src="assets/portrait.png" align="right" width="132" alt="Portrait of Emanuel Nzinga Maimona" />
 
+I'm an Angolan software engineer based in Budapest, working on enterprise software at bp and leading technology at InCharge. My interests lie in software architecture, distributed systems and the engineering decisions that make software reliable at scale. I'm also completing an MSc in Computer Science at ELTE, specialising in software and services architectures.
+
+<br clear="right" />
+
+## What I work on
+
+**Enterprise engineering.** At bp, I own features end to end — connecting backend services, web interfaces and cloud integrations with responsibility for what happens when one of them fails. That has included migrating credentials to AWS Secrets Manager, resumable large-file uploads, Redis caching and the authentication and permission layers around them. → [Read more](https://emanuelmaimona.vercel.app/work/enterprise-engineering)
+
+**Entrepreneurship.** I'm co-founder and CTO of [InCharge](https://emanuelmaimona.vercel.app/work/incharge), an education technology venture helping teachers act on student feedback while a course is still running. My work spans product architecture, a standalone application with Microsoft Single Sign-On, a Canvas LMS integration through LTI 1.3, and the role-based authentication and authorization layer shared across both. → [Read more](https://emanuelmaimona.vercel.app/work/incharge)
+
+**Research.** My MSc research asks: how can a distributed payment workflow recover from failure while preserving a trustworthy history of what happened? The thesis, *A Hybrid Middleware Framework for Integrating Domestic Financial Systems with Blockchain for Secure Cross-Border Financial Transactions*, is a Java and Spring Boot prototype exploring stateful payment sagas, idempotency, compensation and restart recovery on PostgreSQL and Kafka, with evidence anchoring in Hyperledger Fabric. → [Read more](https://emanuelmaimona.vercel.app/research)
+
+## Technical expertise
+
+| Discipline | Technologies |
+|---|---|
+| Backend | Java, Spring Boot, PHP, Python |
+| Frontend | TypeScript, React, JavaScript |
+| Data & messaging | PostgreSQL, MySQL, Redis, Apache Kafka |
+| Cloud & tooling | AWS, Docker, GitHub Actions, Git, Datadog |
+| Architecture & integration | Distributed systems, microservices, REST APIs, event-driven architecture, OAuth 2.0, OpenID Connect, LTI 1.3 |
+| Applied AI | Amazon Bedrock, OpenAI APIs, computer vision, vision-language models |
+
+## Selected projects
+
+| Project | Engineering focus | Link |
+|---|---|---|
+| EACIS | Applied AI — classroom computer vision and vision-language models behind a live insight dashboard | [Source](https://github.com/emaimona/eacis) |
+| Angola Unida | Civic technology connecting citizens with institutions — 2nd place, TchiowaHub Hackathon (Cabinda) | [Source](https://github.com/emaimona/AngolaUnida) |
+| HemoAngola | Django platform for locating blood donors in Angola | [Source](https://github.com/emaimona/hemoangola) |
+| Elo System | K&H Hack3 hackathon prototype — competitive ranking and matchmaking from gameplay data | [Source](https://github.com/emaimona/Hack3-EloSystem-2023) |
+| Dream Music Player | Full-stack music player with authentication, playlist management, track filtering and AJAX | [Source](https://github.com/emaimona/top_secret/tree/main/Dream%20Music%20Player) · [Demo](https://dreammusicplayer.42web.io/) |
+
+More on [github.com/emaimona](https://github.com/emaimona?tab=repositories).
+
+## Contact
+
+[Portfolio](https://emanuelmaimona.vercel.app/) · [Résumé](https://emanuelmaimona.vercel.app/resume) · [Research](https://emanuelmaimona.vercel.app/research) · [LinkedIn](https://www.linkedin.com/in/emanuel-nzinga-maimona/) · [Email](mailto:emanuelmaimona@gmail.com)
+
+<sub>1 Corinthians 1:28</sub>

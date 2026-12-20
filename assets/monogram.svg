@@ -1,0 +1,8 @@
+<svg width="120" height="120" viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="EM monogram of Emanuel Nzinga Maimona">
+  <title>EM monogram</title>
+  <rect width="120" height="120" rx="20" fill="#0b1628" />
+  <g transform="translate(26,34) scale(1.9)" fill="none" stroke-linejoin="miter">
+    <path d="M17 8H6V32H17M6 20H15M21 32V8L27 20L34 8V32" stroke="#f8f7f4" stroke-width="3.5" />
+    <path d="M21 36H34" stroke="#c5a572" stroke-width="2.2" />
+  </g>
+</svg>
